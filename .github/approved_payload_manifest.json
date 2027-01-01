@@ -1,0 +1,33 @@
+{
+  "dist_info_files": {
+    "physis_worlds-0.1.4.dist-info/METADATA": "69dbd5abb46ee01c8dc6835e0e594845f03ccab8dffb1aadbb40030cd4545ed2",
+    "physis_worlds-0.1.4.dist-info/RECORD": "5cc544468d97bf03eaed53ed90d09128c62ae08f4c447c60553360090a67ae35",
+    "physis_worlds-0.1.4.dist-info/WHEEL": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+    "physis_worlds-0.1.4.dist-info/entry_points.txt": "94c9496ba650c174046db694aeef2979f65aac407024c9e774b7821f8206d8fa",
+    "physis_worlds-0.1.4.dist-info/licenses/LICENSE": "61a195078c8d591bb2b2e8ef6e8e76cf0a19b560ca2046e2d5fa76b0d03f0989",
+    "physis_worlds-0.1.4.dist-info/top_level.txt": "3b7a981df0ac39252a871f90b94a35c5c88bc6a3512a349750ca0b759d82bed1"
+  },
+  "dist_name": "physis-worlds",
+  "expected_wheel_generator": "setuptools (80.9.0)",
+  "installed_file_count": 5,
+  "installed_files": {
+    "physis_worlds/__init__.py": "2577d7fc533cfb626cfe8f193952e5f06e48e1ac45a649187ec848a074ece726",
+    "physis_worlds/__main__.py": "0eceedf1ec05fde908344d99a45c181adabf87a8baad0ece932886cc3578830d",
+    "physis_worlds/blind_contract.py": "adcd3a123a1f562d5b0b4ef5d29a261b765e1cc1ef0f1e3ec5c4b019d82d9e33",
+    "physis_worlds/certificates.py": "ac2727374102dba70ba99d2fabb604007012e470c54524d145247a0042c4a7bf",
+    "physis_worlds/environments.py": "d4b1e8b6f86756eea3741c444778a3bb8384865d7ada31ee7879f60cf359b96f"
+  },
+  "py_pkg": "physis_worlds",
+  "repo": "physis-worlds",
+  "schema_version": "open-library-approved-payload-manifest/v2",
+  "source_anchor_sha256": {
+    "CITATION.cff": "2a65f4262326b5624a1c2800815756ca800aa0b064153b831bc6203ba03fef97",
+    "LICENSE": "61a195078c8d591bb2b2e8ef6e8e76cf0a19b560ca2046e2d5fa76b0d03f0989",
+    "README.md": "adb08a7eef1299e3e48142f251024b638251dcc5634d6120e68f611cb18ef527",
+    "pyproject.toml": "7ff228bec7e3f42ecbaaa17e0cd919b89096af80e7aafe364d8a8cd054765efe"
+  },
+  "source_date_epoch": 1798761600,
+  "version": "0.1.4",
+  "wheel_dist_info_sha256": "7169df72d4b07d2d827de58a7c80f51d9c4a8c20a85475d6ffffd67ff9cd07d5",
+  "wheel_installed_payload_sha256": "4cb6c3b0ea34976960eb7f9775adbde22e4a851d9f01faf898c21da11b950660"
+}

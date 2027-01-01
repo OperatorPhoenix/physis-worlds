@@ -1,0 +1,3 @@
+include .gitattributes LICENSE README.md REFERENCE.md CITATION.cff pyproject.toml MANIFEST.in release_manifest.json
+recursive-include .github *.yml *.yaml *.py *.json *.txt
+recursive-include tests *.py

@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: If you use this software, formal proof library, or research manuscript collection, please cite
+  it using the metadata below (released under MITNC-1.1).
+type: software
+title: 'PHYSIS Worlds (physis-worlds): Blind Symmetry-Conjugated Physical Worlds and Conserved Ecological
+  Benchmarks'
+version: 0.1.4
+date-released: '2027-01-01'
+authors:
+- family-names: Phoenix
+  alias: OperatorPhoenix
+  website: https://github.com/OperatorPhoenix
+repository-code: https://github.com/OperatorPhoenix/physis-worlds
+url: https://github.com/OperatorPhoenix/open-library
+license-url: https://github.com/OperatorPhoenix/physis-worlds/blob/main/LICENSE
+abstract: Standalone zero-asset Python environment suite providing five blind, rest-stationary, symmetry-conjugated
+  physical worlds (`ForagingGridWorld`, `ModalEscapeWorld`, `ConservedCommonsWorld`, `StoichiometricCraftWorld`,
+  `EmbodiedArenaWorld`) with exact whole-number conservation books and R/K newborn orbit chance ceilings.
+keywords:
+- physis-worlds
+- embodied-benchmarks
+- symmetry-conjugation
+- conservation-laws
+- anti-shortcut-evaluation
+references:
+- type: report
+  title: 'P09: Closed-Grammar Developmental Physics, Blind Physical Worlds, and Non-Invasive Observatories
+    for Embodied Systems'
+  authors:
+  - family-names: Phoenix
+    alias: OperatorPhoenix
+    website: https://github.com/OperatorPhoenix
+  year: 2027
+  url: https://github.com/OperatorPhoenix/open-library/blob/main/papers/manuscripts/P09_developmental_physics_and_embodied_systems.md
